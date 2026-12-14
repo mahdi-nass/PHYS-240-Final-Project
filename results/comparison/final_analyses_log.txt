@@ -1,0 +1,186 @@
+                                              rho  rho_within_tier
+model        predictor                                            
+qwen2.5-1.5b Mahalanobis (full, shrinkage)  0.849            0.666
+             Mahalanobis (projected, d')    0.793            0.569
+             centroid distance              0.861            0.681
+             d' (cross-fitted direction)    0.844            0.657
+             full theory (SNR)              0.864            0.695
+qwen2.5-3b   Mahalanobis (full, shrinkage)  0.875            0.660
+             Mahalanobis (projected, d')    0.803            0.536
+             centroid distance              0.885            0.684
+             d' (cross-fitted direction)    0.874            0.643
+             full theory (SNR)              0.895            0.720
+qwen2.5-7b   Mahalanobis (full, shrinkage)  0.895            0.759
+             Mahalanobis (projected, d')    0.846            0.653
+             centroid distance              0.877            0.733
+             d' (cross-fitted direction)    0.883            0.720
+             full theory (SNR)              0.885            0.779
+       model  m                      baseline  rho_theory_minus_baseline     lo    hi     p
+qwen2.5-1.5b  1             centroid distance                      0.022 -0.003 0.050 0.086
+qwen2.5-1.5b  1   Mahalanobis (projected, d')                      0.095  0.033 0.165 0.002
+qwen2.5-1.5b  1   d' (cross-fitted direction)                      0.031 -0.003 0.071 0.074
+qwen2.5-1.5b  1 Mahalanobis (full, shrinkage)                      0.027 -0.007 0.064 0.117
+qwen2.5-1.5b  2             centroid distance                      0.003 -0.018 0.024 0.747
+qwen2.5-1.5b  2   Mahalanobis (projected, d')                      0.067  0.009 0.131 0.023
+qwen2.5-1.5b  2   d' (cross-fitted direction)                      0.026 -0.006 0.059 0.107
+qwen2.5-1.5b  2 Mahalanobis (full, shrinkage)                      0.018 -0.015 0.051 0.298
+qwen2.5-1.5b  5             centroid distance                      0.004 -0.017 0.025 0.668
+qwen2.5-1.5b  5   Mahalanobis (projected, d')                      0.057  0.014 0.111 0.011
+qwen2.5-1.5b  5   d' (cross-fitted direction)                      0.014 -0.004 0.034 0.144
+qwen2.5-1.5b  5 Mahalanobis (full, shrinkage)                      0.014 -0.010 0.038 0.240
+qwen2.5-1.5b 10             centroid distance                     -0.013 -0.039 0.011 0.262
+qwen2.5-1.5b 10   Mahalanobis (projected, d')                      0.068  0.032 0.115 0.000
+qwen2.5-1.5b 10   d' (cross-fitted direction)                      0.009 -0.004 0.025 0.162
+qwen2.5-1.5b 10 Mahalanobis (full, shrinkage)                      0.002 -0.021 0.025 0.873
+  qwen2.5-3b  1             centroid distance                      0.023  0.000 0.047 0.048
+  qwen2.5-3b  1   Mahalanobis (projected, d')                      0.108  0.048 0.186 0.000
+  qwen2.5-3b  1   d' (cross-fitted direction)                      0.015 -0.014 0.044 0.280
+  qwen2.5-3b  1 Mahalanobis (full, shrinkage)                      0.045  0.016 0.080 0.002
+  qwen2.5-3b  2             centroid distance                      0.011 -0.011 0.033 0.334
+  qwen2.5-3b  2   Mahalanobis (projected, d')                      0.118  0.052 0.199 0.002
+  qwen2.5-3b  2   d' (cross-fitted direction)                      0.039  0.010 0.073 0.006
+  qwen2.5-3b  2 Mahalanobis (full, shrinkage)                      0.036  0.004 0.070 0.023
+  qwen2.5-3b  5             centroid distance                     -0.000 -0.024 0.021 0.962
+  qwen2.5-3b  5   Mahalanobis (projected, d')                      0.088  0.034 0.162 0.002
+  qwen2.5-3b  5   d' (cross-fitted direction)                      0.021  0.001 0.044 0.039
+  qwen2.5-3b  5 Mahalanobis (full, shrinkage)                      0.007 -0.016 0.029 0.534
+  qwen2.5-3b 10             centroid distance                      0.006 -0.019 0.033 0.624
+  qwen2.5-3b 10   Mahalanobis (projected, d')                      0.053  0.019 0.102 0.000
+  qwen2.5-3b 10   d' (cross-fitted direction)                      0.008 -0.004 0.022 0.180
+  qwen2.5-3b 10 Mahalanobis (full, shrinkage)                     -0.008 -0.032 0.012 0.476
+  qwen2.5-7b  1             centroid distance                      0.007 -0.017 0.032 0.626
+  qwen2.5-7b  1   Mahalanobis (projected, d')                      0.017 -0.035 0.065 0.543
+  qwen2.5-7b  1   d' (cross-fitted direction)                     -0.019 -0.062 0.020 0.335
+  qwen2.5-7b  1 Mahalanobis (full, shrinkage)                     -0.014 -0.049 0.020 0.386
+  qwen2.5-7b  2             centroid distance                     -0.002 -0.021 0.016 0.865
+  qwen2.5-7b  2   Mahalanobis (projected, d')                      0.066  0.026 0.118 0.000
+  qwen2.5-7b  2   d' (cross-fitted direction)                      0.017 -0.005 0.042 0.136
+  qwen2.5-7b  2 Mahalanobis (full, shrinkage)                     -0.013 -0.039 0.011 0.278
+  qwen2.5-7b  5             centroid distance                      0.016 -0.005 0.040 0.118
+  qwen2.5-7b  5   Mahalanobis (projected, d')                      0.033 -0.001 0.076 0.063
+  qwen2.5-7b  5   d' (cross-fitted direction)                      0.004 -0.014 0.023 0.628
+  qwen2.5-7b  5 Mahalanobis (full, shrinkage)                     -0.004 -0.024 0.015 0.699
+  qwen2.5-7b 10             centroid distance                      0.008 -0.030 0.046 0.611
+  qwen2.5-7b 10   Mahalanobis (projected, d')                      0.036  0.011 0.068 0.002
+  qwen2.5-7b 10   d' (cross-fitted direction)                      0.003 -0.010 0.018 0.634
+  qwen2.5-7b 10 Mahalanobis (full, shrinkage)                     -0.012 -0.040 0.013 0.348
+m                                                                       1   ...     10
+model        predictor                     fit                              ...       
+qwen2.5-1.5b Mahalanobis (full, shrinkage) 2-param link, 10-fold CV  0.587  ...  0.788
+             Mahalanobis (projected, d')   2-param link, 10-fold CV  0.520  ...  0.723
+             centroid distance             2-param link, 10-fold CV  0.596  ...  0.823
+             full theory (SNR)             2-param link, 10-fold CV  0.646  ...  0.829
+                                           zero parameters          -6.799  ...  0.273
+qwen2.5-3b   Mahalanobis (full, shrinkage) 2-param link, 10-fold CV  0.618  ...  0.768
+             Mahalanobis (projected, d')   2-param link, 10-fold CV  0.521  ...  0.680
+             centroid distance             2-param link, 10-fold CV  0.662  ...  0.812
+             full theory (SNR)             2-param link, 10-fold CV  0.721  ...  0.841
+                                           zero parameters          -3.046  ...  0.751
+qwen2.5-7b   Mahalanobis (full, shrinkage) 2-param link, 10-fold CV  0.701  ...  0.783
+             Mahalanobis (projected, d')   2-param link, 10-fold CV  0.651  ...  0.748
+             centroid distance             2-param link, 10-fold CV  0.679  ...  0.836
+             full theory (SNR)             2-param link, 10-fold CV  0.696  ...  0.889
+                                           zero parameters           0.329  ...  0.858
+
+[15 rows x 4 columns]
+       model                     predictor  r2_pooled_over_m  r2_pooled_with_logm_term  r2_pooled_zero_param
+qwen2.5-1.5b             centroid distance             0.332                     0.777                   NaN
+qwen2.5-1.5b   Mahalanobis (projected, d')             0.325                     0.756                   NaN
+qwen2.5-1.5b Mahalanobis (full, shrinkage)             0.339                     0.775                   NaN
+qwen2.5-1.5b             full theory (SNR)             0.804                     0.849                   NaN
+qwen2.5-1.5b             full theory (SNR)               NaN                       NaN                -0.365
+  qwen2.5-3b             centroid distance             0.396                     0.855                   NaN
+  qwen2.5-3b   Mahalanobis (projected, d')             0.339                     0.812                   NaN
+  qwen2.5-3b Mahalanobis (full, shrinkage)             0.392                     0.849                   NaN
+  qwen2.5-3b             full theory (SNR)             0.857                     0.912                   NaN
+  qwen2.5-3b             full theory (SNR)               NaN                       NaN                 0.474
+  qwen2.5-7b             centroid distance             0.505                     0.834                   NaN
+  qwen2.5-7b   Mahalanobis (projected, d')             0.478                     0.804                   NaN
+  qwen2.5-7b Mahalanobis (full, shrinkage)             0.520                     0.842                   NaN
+  qwen2.5-7b             full theory (SNR)             0.883                     0.895                   NaN
+  qwen2.5-7b             full theory (SNR)               NaN                       NaN                 0.777
+qwen2.5-1.5b m 1 learning rules done
+qwen2.5-1.5b m 2 learning rules done
+qwen2.5-1.5b m 5 learning rules done
+qwen2.5-1.5b m 10 learning rules done
+qwen2.5-3b m 1 learning rules done
+qwen2.5-3b m 2 learning rules done
+qwen2.5-3b m 5 learning rules done
+qwen2.5-3b m 10 learning rules done
+qwen2.5-7b m 1 learning rules done
+qwen2.5-7b m 2 learning rules done
+qwen2.5-7b m 5 learning rules done
+qwen2.5-7b m 10 learning rules done
+       model  m               rule  last_label     n  agreement  logloss  kappa  c_median  ceiling_AB_vs_foobar  kappa_self_AB_vs_foobar  whiten_shrinkage
+qwen2.5-1.5b  1          prototype       False 19392      0.746    0.535  0.487       NaN                 0.602                    0.166             0.113
+qwen2.5-1.5b  1          prototype        True 19392      0.745    0.528  0.483       NaN                 0.602                    0.166             0.113
+qwen2.5-1.5b  1     exemplar (GCM)       False 19392      0.746    0.535  0.487      0.05                 0.602                    0.166             0.113
+qwen2.5-1.5b  1     exemplar (GCM)        True 19392      0.745    0.528  0.483      0.05                 0.602                    0.166             0.113
+qwen2.5-1.5b  1 whitened prototype       False 19392      0.746    0.561  0.493       NaN                 0.602                    0.166             0.113
+qwen2.5-1.5b  1 whitened prototype        True 19392      0.746    0.555  0.493       NaN                 0.602                    0.166             0.113
+qwen2.5-1.5b  2          prototype       False 19392      0.619    0.661  0.060       NaN                 0.765                    0.485             0.112
+qwen2.5-1.5b  2          prototype        True 19392      0.623    0.655  0.092       NaN                 0.765                    0.485             0.112
+qwen2.5-1.5b  2     exemplar (GCM)       False 19392      0.612    0.664  0.053      1.00                 0.765                    0.485             0.112
+qwen2.5-1.5b  2     exemplar (GCM)        True 19392      0.616    0.658  0.087      1.00                 0.765                    0.485             0.112
+qwen2.5-1.5b  2 whitened prototype       False 19392      0.546    0.685  0.040       NaN                 0.765                    0.485             0.112
+qwen2.5-1.5b  2 whitened prototype        True 19392      0.570    0.680  0.104       NaN                 0.765                    0.485             0.112
+qwen2.5-1.5b  5          prototype       False 19392      0.788    0.499  0.080       NaN                 0.830                    0.433             0.111
+qwen2.5-1.5b  5          prototype        True 19392      0.791    0.490  0.109       NaN                 0.830                    0.433             0.111
+qwen2.5-1.5b  5     exemplar (GCM)       False 19392      0.780    0.514  0.083      4.00                 0.830                    0.433             0.111
+qwen2.5-1.5b  5     exemplar (GCM)        True 19392      0.780    0.505  0.105      4.00                 0.830                    0.433             0.111
+qwen2.5-1.5b  5 whitened prototype       False 19392      0.684    0.598  0.068       NaN                 0.830                    0.433             0.111
+qwen2.5-1.5b  5 whitened prototype        True 19392      0.686    0.591  0.096       NaN                 0.830                    0.433             0.111
+qwen2.5-1.5b 10          prototype       False 19392      0.869    0.358  0.096       NaN                 0.891                    0.423             0.111
+qwen2.5-1.5b 10          prototype        True 19392      0.870    0.351  0.109       NaN                 0.891                    0.423             0.111
+qwen2.5-1.5b 10     exemplar (GCM)       False 19392      0.860    0.382  0.091      4.00                 0.891                    0.423             0.111
+qwen2.5-1.5b 10     exemplar (GCM)        True 19392      0.862    0.375  0.111      4.00                 0.891                    0.423             0.111
+qwen2.5-1.5b 10 whitened prototype       False 19392      0.801    0.466  0.074       NaN                 0.891                    0.423             0.111
+qwen2.5-1.5b 10 whitened prototype        True 19392      0.803    0.462  0.081       NaN                 0.891                    0.423             0.111
+  qwen2.5-3b  1          prototype       False 19392      0.645    0.629  0.233       NaN                 0.808                    0.613             0.130
+  qwen2.5-3b  1          prototype        True 19392      0.823    0.379  0.630       NaN                 0.808                    0.613             0.130
+  qwen2.5-3b  1     exemplar (GCM)       False 19392      0.645    0.629  0.233      0.05                 0.808                    0.613             0.130
+  qwen2.5-3b  1     exemplar (GCM)        True 19392      0.823    0.379  0.630      0.05                 0.808                    0.613             0.130
+  qwen2.5-3b  1 whitened prototype       False 19392      0.621    0.661  0.242       NaN                 0.808                    0.613             0.130
+  qwen2.5-3b  1 whitened prototype        True 19392      0.807    0.434  0.613       NaN                 0.808                    0.613             0.130
+  qwen2.5-3b  2          prototype       False 19392      0.721    0.562  0.163       NaN                 0.729                    0.338             0.127
+  qwen2.5-3b  2          prototype        True 19392      0.785    0.435  0.458       NaN                 0.729                    0.338             0.127
+  qwen2.5-3b  2     exemplar (GCM)       False 19392      0.708    0.576  0.157      8.00                 0.729                    0.338             0.127
+  qwen2.5-3b  2     exemplar (GCM)        True 19392      0.776    0.453  0.446      8.00                 0.729                    0.338             0.127
+  qwen2.5-3b  2 whitened prototype       False 19392      0.607    0.659  0.158       NaN                 0.729                    0.338             0.127
+  qwen2.5-3b  2 whitened prototype        True 19392      0.720    0.559  0.423       NaN                 0.729                    0.338             0.127
+  qwen2.5-3b  5          prototype       False 19392      0.856    0.379  0.120       NaN                 0.865                    0.430             0.126
+  qwen2.5-3b  5          prototype        True 19392      0.861    0.360  0.175       NaN                 0.865                    0.430             0.126
+  qwen2.5-3b  5     exemplar (GCM)       False 19392      0.841    0.403  0.106      8.00                 0.865                    0.430             0.126
+  qwen2.5-3b  5     exemplar (GCM)        True 19392      0.844    0.386  0.161      8.00                 0.865                    0.430             0.126
+  qwen2.5-3b  5 whitened prototype       False 19392      0.707    0.559  0.073       NaN                 0.865                    0.430             0.126
+  qwen2.5-3b  5 whitened prototype        True 19392      0.716    0.549  0.128       NaN                 0.865                    0.430             0.126
+  qwen2.5-3b 10          prototype       False 19392      0.920    0.230  0.131       NaN                 0.925                    0.436             0.126
+  qwen2.5-3b 10          prototype        True 19392      0.922    0.225  0.174       NaN                 0.925                    0.436             0.126
+  qwen2.5-3b 10     exemplar (GCM)       False 19392      0.908    0.264  0.132      8.00                 0.925                    0.436             0.126
+  qwen2.5-3b 10     exemplar (GCM)        True 19392      0.910    0.260  0.157      8.00                 0.925                    0.436             0.126
+  qwen2.5-3b 10 whitened prototype       False 19392      0.837    0.388  0.099       NaN                 0.925                    0.436             0.126
+  qwen2.5-3b 10 whitened prototype        True 19392      0.838    0.386  0.103       NaN                 0.925                    0.436             0.126
+  qwen2.5-7b  1          prototype       False 19392      0.692    0.594  0.130       NaN                 0.717                    0.417             0.121
+  qwen2.5-7b  1          prototype        True 19392      0.758    0.485  0.412       NaN                 0.717                    0.417             0.121
+  qwen2.5-7b  1     exemplar (GCM)       False 19392      0.692    0.594  0.130      0.05                 0.717                    0.417             0.121
+  qwen2.5-7b  1     exemplar (GCM)        True 19392      0.758    0.485  0.412      0.05                 0.717                    0.417             0.121
+  qwen2.5-7b  1 whitened prototype       False 19392      0.543    0.686  0.052       NaN                 0.717                    0.417             0.121
+  qwen2.5-7b  1 whitened prototype        True 19392      0.697    0.602  0.391       NaN                 0.717                    0.417             0.121
+  qwen2.5-7b  2          prototype       False 19392      0.805    0.437  0.263       NaN                 0.761                    0.359             0.122
+  qwen2.5-7b  2          prototype        True 19392      0.812    0.419  0.328       NaN                 0.761                    0.359             0.122
+  qwen2.5-7b  2     exemplar (GCM)       False 19392      0.786    0.468  0.242      4.00                 0.761                    0.359             0.122
+  qwen2.5-7b  2     exemplar (GCM)        True 19392      0.789    0.451  0.291      4.00                 0.761                    0.359             0.122
+  qwen2.5-7b  2 whitened prototype       False 19392      0.632    0.640  0.190       NaN                 0.761                    0.359             0.122
+  qwen2.5-7b  2 whitened prototype        True 19392      0.643    0.628  0.218       NaN                 0.761                    0.359             0.122
+  qwen2.5-7b  5          prototype       False 19392      0.905    0.258  0.198       NaN                 0.915                    0.435             0.124
+  qwen2.5-7b  5          prototype        True 19392      0.905    0.258  0.201       NaN                 0.915                    0.435             0.124
+  qwen2.5-7b  5     exemplar (GCM)       False 19392      0.884    0.312  0.186      4.00                 0.915                    0.435             0.124
+  qwen2.5-7b  5     exemplar (GCM)        True 19392      0.883    0.312  0.182      4.00                 0.915                    0.435             0.124
+  qwen2.5-7b  5 whitened prototype       False 19392      0.731    0.529  0.095       NaN                 0.915                    0.435             0.124
+  qwen2.5-7b  5 whitened prototype        True 19392      0.731    0.529  0.095       NaN                 0.915                    0.435             0.124
+  qwen2.5-7b 10          prototype       False 19392      0.942    0.169  0.224       NaN                 0.962                    0.498             0.126
+  qwen2.5-7b 10          prototype        True 19392      0.942    0.168  0.223       NaN                 0.962                    0.498             0.126
+  qwen2.5-7b 10     exemplar (GCM)       False 19392      0.925    0.220  0.151      8.00                 0.962                    0.498             0.126
+  qwen2.5-7b 10     exemplar (GCM)        True 19392      0.925    0.220  0.152      8.00                 0.962                    0.498             0.126
+  qwen2.5-7b 10 whitened prototype       False 19392      0.848    0.363  0.097       NaN                 0.962                    0.498             0.126
+  qwen2.5-7b 10 whitened prototype        True 19392      0.847    0.363  0.096       NaN                 0.962                    0.498             0.126

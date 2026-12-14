@@ -1,0 +1,7 @@
+# Pilot: small model, ~10 tasks, m in {1,5}; results go to results/pilot/
+model_name: Qwen/Qwen2.5-1.5B
+model_tag: pilot
+pilot_tasks: 10
+behavior:
+  ms: [1, 5]
+  n_support_sets: 12

@@ -1,0 +1,16 @@
+model,predictor,r2_pooled_over_m,r2_pooled_with_logm_term,r2_pooled_zero_param
+qwen2.5-1.5b,centroid distance,0.33164940167031465,0.7773089343667394,
+qwen2.5-1.5b,"Mahalanobis (projected, d')",0.32503530917427204,0.755843115573218,
+qwen2.5-1.5b,"Mahalanobis (full, shrinkage)",0.33874070630833,0.775043644304887,
+qwen2.5-1.5b,full theory (SNR),0.8040888768838939,0.8492709864155895,
+qwen2.5-1.5b,full theory (SNR),,,-0.36452750329754613
+qwen2.5-3b,centroid distance,0.3955317977759897,0.8546108994913746,
+qwen2.5-3b,"Mahalanobis (projected, d')",0.33925533870195945,0.8121297308830965,
+qwen2.5-3b,"Mahalanobis (full, shrinkage)",0.3915871558446812,0.8485865452398436,
+qwen2.5-3b,full theory (SNR),0.8569669570003846,0.9124988536226109,
+qwen2.5-3b,full theory (SNR),,,0.47370217113723745
+qwen2.5-7b,centroid distance,0.5052069219999457,0.8340653550062519,
+qwen2.5-7b,"Mahalanobis (projected, d')",0.47769415152123695,0.8037699859572125,
+qwen2.5-7b,"Mahalanobis (full, shrinkage)",0.5202023153832858,0.8416257675144173,
+qwen2.5-7b,full theory (SNR),0.883476314128383,0.8949951891747507,
+qwen2.5-7b,full theory (SNR),,,0.7768721544401312

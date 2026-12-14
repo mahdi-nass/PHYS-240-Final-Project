@@ -1,0 +1,31 @@
+# Shared defaults; model configs override these keys.
+seed: 0
+device: mps
+dtype: float32
+tasks_file: data/tasks.json
+concepts_file: data/concepts.csv
+cache_dir: cache            # activations: cache/<model_tag>/...
+results_dir: results        # per-model outputs: results/<model_tag>/...
+layers: all                 # 'all' or a list of hidden-state indices (0 = embeddings)
+
+context_free:
+  templates:
+    - "The word is: {w}"
+    - "Here is a word: {w}"
+    - "Consider the following: {w}"
+    - "Next item on the list: {w}"
+    - "Input: {w}"
+  batch_size: 64
+
+behavior:
+  ms: [1, 2, 5, 10]
+  labelsets:
+    AB: [" A", " B"]
+    foobar: [" foo", " bar"]
+  n_support_sets: 24        # support-set draws per (task, m, labelset)
+  queries_per_class: 2      # queries per class per support set (share the cached prefix)
+  prefix_batch: 16          # prefixes per forward pass
+  # prompt pieces: each example is  "Input: <word>\nLabel: <label>\n" ; the query ends after "Label:"
+  input_prefix: "Input:"
+  label_prefix: "\nLabel:"
+  example_sep: "\n"

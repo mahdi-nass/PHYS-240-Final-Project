@@ -1,0 +1,61 @@
+# selfcheck max |logp cached - logp full| = 0.0000
+
+### task=t000 (body part vs clothing), m=1, query=ear (class a), correct=' A'
+--- prompt ---
+Input: leotard
+Label: B
+Input: hand
+Label: A
+Input: ear
+Label:
+--- logp correct (cached / full) = -0.962 / -0.962; logp incorrect = -1.192; label mass = 0.686
+
+### task=t000 (body part vs clothing), m=1, query=stomach (class a), correct=' A'
+--- prompt ---
+Input: leotard
+Label: B
+Input: hand
+Label: A
+Input: stomach
+Label:
+--- logp correct (cached / full) = -1.271 / -1.271; logp incorrect = -1.106; label mass = 0.611
+
+### task=t000 (body part vs clothing), m=1, query=undershirt (class b), correct=' B'
+--- prompt ---
+Input: leotard
+Label: B
+Input: hand
+Label: A
+Input: undershirt
+Label:
+--- logp correct (cached / full) = -1.207 / -1.207; logp incorrect = -1.007; label mass = 0.664
+
+### task=t000 (body part vs clothing), m=1, query=suspenders (class b), correct=' B'
+--- prompt ---
+Input: leotard
+Label: B
+Input: hand
+Label: A
+Input: suspenders
+Label:
+--- logp correct (cached / full) = -0.914 / -0.914; logp incorrect = -1.098; label mass = 0.735
+
+### task=t000 (body part vs clothing), m=1, query=shoulder (class a), correct=' A'
+--- prompt ---
+Input: foot
+Label: A
+Input: skirt
+Label: B
+Input: shoulder
+Label:
+--- logp correct (cached / full) = -2.537 / -2.537; logp incorrect = -2.029; label mass = 0.211
+
+### task=t000 (body part vs clothing), m=1, query=mouth (class a), correct=' A'
+--- prompt ---
+Input: foot
+Label: A
+Input: skirt
+Label: B
+Input: mouth
+Label:
+--- logp correct (cached / full) = -2.661 / -2.661; logp incorrect = -2.415; label mass = 0.159

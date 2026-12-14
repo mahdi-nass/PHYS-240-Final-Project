@@ -1,0 +1,61 @@
+# selfcheck max |logp cached - logp full| = 0.0000
+
+### task=t018 (mammal vs musical instrument), m=1, query=hyena (class a), correct=' A'
+--- prompt ---
+Input: manatee
+Label: A
+Input: violin
+Label: B
+Input: hyena
+Label:
+--- logp correct (cached / full) = -2.230 / -2.230; logp incorrect = -1.647; label mass = 0.300
+
+### task=t018 (mammal vs musical instrument), m=1, query=meerkat (class a), correct=' A'
+--- prompt ---
+Input: manatee
+Label: A
+Input: violin
+Label: B
+Input: meerkat
+Label:
+--- logp correct (cached / full) = -2.406 / -2.406; logp incorrect = -1.507; label mass = 0.312
+
+### task=t018 (mammal vs musical instrument), m=1, query=harmonica (class b), correct=' B'
+--- prompt ---
+Input: manatee
+Label: A
+Input: violin
+Label: B
+Input: harmonica
+Label:
+--- logp correct (cached / full) = -1.297 / -1.297; logp incorrect = -1.831; label mass = 0.434
+
+### task=t018 (mammal vs musical instrument), m=1, query=accordion (class b), correct=' B'
+--- prompt ---
+Input: manatee
+Label: A
+Input: violin
+Label: B
+Input: accordion
+Label:
+--- logp correct (cached / full) = -1.358 / -1.358; logp incorrect = -1.659; label mass = 0.447
+
+### task=t018 (mammal vs musical instrument), m=1, query=reindeer (class a), correct=' A'
+--- prompt ---
+Input: fox
+Label: A
+Input: tambourine
+Label: B
+Input: reindeer
+Label:
+--- logp correct (cached / full) = -1.910 / -1.910; logp incorrect = -1.424; label mass = 0.389
+
+### task=t018 (mammal vs musical instrument), m=1, query=meerkat (class a), correct=' A'
+--- prompt ---
+Input: fox
+Label: A
+Input: tambourine
+Label: B
+Input: meerkat
+Label:
+--- logp correct (cached / full) = -1.480 / -1.481; logp incorrect = -1.138; label mass = 0.548

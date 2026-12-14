@@ -1,0 +1,4 @@
+signal max|emp-si34| = 0.0067028919385537025
+bias max|emp-si34| = 0.01677984011607836
+dimension max|emp-si34| = 0.0726580647669931
+overlap max|emp-si34| = 0.009652116542715194

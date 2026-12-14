@@ -1,0 +1,5 @@
+model_name: Qwen/Qwen2.5-7B
+model_tag: qwen2.5-7b
+prefix_batch: 8
+dtype: float16
+selfcheck_tol: 0.08

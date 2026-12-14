@@ -1,0 +1,61 @@
+model,m,predictor,fit,r2,mae,pearson
+qwen2.5-1.5b,1,centroid distance,"2-param link, 10-fold CV",0.5960244788577052,0.031104400832166146,
+qwen2.5-1.5b,1,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.5202467489401259,0.035641954353636936,
+qwen2.5-1.5b,1,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.5872124611046604,0.031918093052784625,
+qwen2.5-1.5b,1,full theory (SNR),"2-param link, 10-fold CV",0.6456803140865227,0.029184133541564922,
+qwen2.5-1.5b,1,full theory (SNR),zero parameters,-6.798552799434206,0.16077603025310458,0.8164277105871515
+qwen2.5-1.5b,2,centroid distance,"2-param link, 10-fold CV",0.6323712505761674,0.033132235414470704,
+qwen2.5-1.5b,2,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.5195121063105351,0.03856365238525339,
+qwen2.5-1.5b,2,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.6042202360658107,0.0351200487957346,
+qwen2.5-1.5b,2,full theory (SNR),"2-param link, 10-fold CV",0.654386367887409,0.03190854691138673,
+qwen2.5-1.5b,2,full theory (SNR),zero parameters,-10.28418500370079,0.22945161196562708,0.7548145020508712
+qwen2.5-1.5b,5,centroid distance,"2-param link, 10-fold CV",0.7738164961386398,0.043084333129917794,
+qwen2.5-1.5b,5,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.7037084246714574,0.04989053380175981,
+qwen2.5-1.5b,5,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.7529547059769848,0.04560781981852259,
+qwen2.5-1.5b,5,full theory (SNR),"2-param link, 10-fold CV",0.8038673316296023,0.042000863376133915,
+qwen2.5-1.5b,5,full theory (SNR),zero parameters,-0.5254666353872341,0.12897683247743597,0.8366819437144893
+qwen2.5-1.5b,10,centroid distance,"2-param link, 10-fold CV",0.8229106799839292,0.03621669772811578,
+qwen2.5-1.5b,10,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.7229276170424056,0.045726152998931645,
+qwen2.5-1.5b,10,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.7875050795790949,0.04046775995598624,
+qwen2.5-1.5b,10,full theory (SNR),"2-param link, 10-fold CV",0.8285420491824387,0.03569673673335743,
+qwen2.5-1.5b,10,full theory (SNR),zero parameters,0.27314032057690285,0.08056933643079636,0.8521305851077968
+qwen2.5-3b,1,centroid distance,"2-param link, 10-fold CV",0.6616435464245993,0.034914179593132096,
+qwen2.5-3b,1,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.5209403862620166,0.03919794526689559,
+qwen2.5-3b,1,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.6182201429018919,0.036630327585415186,
+qwen2.5-3b,1,full theory (SNR),"2-param link, 10-fold CV",0.7209135929216927,0.031553616916650006,
+qwen2.5-3b,1,full theory (SNR),zero parameters,-3.0462464073691784,0.13616010888166372,0.8408292568301867
+qwen2.5-3b,2,centroid distance,"2-param link, 10-fold CV",0.7111368006985899,0.046035696455263134,
+qwen2.5-3b,2,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.5552981910176984,0.05752278224431494,
+qwen2.5-3b,2,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.6782064493920373,0.049075069239573804,
+qwen2.5-3b,2,full theory (SNR),"2-param link, 10-fold CV",0.7403850299191215,0.04441566007515936,
+qwen2.5-3b,2,full theory (SNR),zero parameters,-0.6216299252591715,0.12325352132711376,0.8518812862853176
+qwen2.5-3b,5,centroid distance,"2-param link, 10-fold CV",0.8376713457767355,0.032276468207830485,
+qwen2.5-3b,5,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.7046033489095975,0.046201576254160076,
+qwen2.5-3b,5,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.8148379388251719,0.035583749100365734,
+qwen2.5-3b,5,full theory (SNR),"2-param link, 10-fold CV",0.8464006346523286,0.032266125625396914,
+qwen2.5-3b,5,full theory (SNR),zero parameters,0.4828060633179393,0.060925618606498234,0.8850296597727773
+qwen2.5-3b,10,centroid distance,"2-param link, 10-fold CV",0.8123128095885542,0.027093599646709647,
+qwen2.5-3b,10,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.6797125059646,0.0341755412457564,
+qwen2.5-3b,10,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.7677718115092911,0.029388664134757676,
+qwen2.5-3b,10,full theory (SNR),"2-param link, 10-fold CV",0.8410950298823159,0.025261469944918173,
+qwen2.5-3b,10,full theory (SNR),zero parameters,0.7507146518080219,0.033492953376789335,0.9201890278192253
+qwen2.5-7b,1,centroid distance,"2-param link, 10-fold CV",0.6790672539038713,0.04800121900221945,
+qwen2.5-7b,1,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.6508355818644227,0.04839267258807019,
+qwen2.5-7b,1,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.7010384910351214,0.046813941452196965,
+qwen2.5-7b,1,full theory (SNR),"2-param link, 10-fold CV",0.6961570657162648,0.04400064595752247,
+qwen2.5-7b,1,full theory (SNR),zero parameters,0.32885814480164655,0.06917677805669871,0.8341241796328123
+qwen2.5-7b,2,centroid distance,"2-param link, 10-fold CV",0.8174615874723785,0.03944920281744332,
+qwen2.5-7b,2,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.7221670882509413,0.047682569617669965,
+qwen2.5-7b,2,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.8257563186680622,0.03865810353174194,
+qwen2.5-7b,2,full theory (SNR),"2-param link, 10-fold CV",0.8427216467152489,0.0356237093722281,
+qwen2.5-7b,2,full theory (SNR),zero parameters,0.5589204757859196,0.06492787880657433,0.9072582532613168
+qwen2.5-7b,5,centroid distance,"2-param link, 10-fold CV",0.8665485451384523,0.02514024267228975,
+qwen2.5-7b,5,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.7828006754000987,0.031913432632859645,
+qwen2.5-7b,5,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.8566696411419725,0.024434499387763573,
+qwen2.5-7b,5,full theory (SNR),"2-param link, 10-fold CV",0.8713476487057308,0.023850602055610296,
+qwen2.5-7b,5,full theory (SNR),zero parameters,0.8002710990836819,0.030366687385246068,0.9314432735049121
+qwen2.5-7b,10,centroid distance,"2-param link, 10-fold CV",0.8356065628457627,0.021882235927140475,
+qwen2.5-7b,10,"Mahalanobis (projected, d')","2-param link, 10-fold CV",0.7481211810568837,0.024391104903805794,
+qwen2.5-7b,10,"Mahalanobis (full, shrinkage)","2-param link, 10-fold CV",0.7830655962650632,0.023169203656259973,
+qwen2.5-7b,10,full theory (SNR),"2-param link, 10-fold CV",0.8893818662362705,0.018824739643741237,
+qwen2.5-7b,10,full theory (SNR),zero parameters,0.8578175872012712,0.021284142094652188,0.9496805752940728
